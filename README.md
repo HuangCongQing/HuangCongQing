@@ -2,65 +2,32 @@
 
 <!-- <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="10px"> -->
 
-具身智能VLA/自动驾驶/点云视觉感知/深度学习 | 公众号[**『双愚』**](https://user-images.githubusercontent.com/20675770/169835565-08fc9a49-573e-478a-84fc-d9b7c5fa27ff.png)| [知乎](https://www.zhihu.com/people/huang-zhong-qing-) 
-聊科研技术,谈人生思考,欢迎关注
+具身智能 VLA / WAM / RL | 公众号 **具身智能产学研** | 公众号[**『双愚』**](https://user-images.githubusercontent.com/20675770/169835565-08fc9a49-573e-478a-84fc-d9b7c5fa27ff.png) | [知乎](https://www.zhihu.com/people/huang-zhong-qing-)
 
-如有疑问，微信：shuangyu_ai
+写具身研究和产业动态：论文方法、融资落地、进厂进店。欢迎关注。
 
-Plus: 本人创建知识星球 **【自动驾驶感知(PCL/ROS+DL)】** 专注于自动驾驶感知领域，包括传统方法(PCL点云库,ROS)和深度学习（目标检测+语义分割）方法。同时涉及Apollo，Autoware(基于ros2)，BEV感知，三维重建，SLAM(视觉+激光雷达) ，模型压缩（蒸馏+剪枝+量化等），自动驾驶模拟仿真，自动驾驶数据集标注&数据闭环等自动驾驶全栈技术，欢迎扫码二维码加入，一起登顶自动驾驶的高峰！
+微信：shuangyu_ai
 
-更多自动驾驶相关交流群，欢迎扫码加入：[自动驾驶感知(PCL/ROS+DL)：技术交流群汇总(新版)](https://mp.weixin.qq.com/s?__biz=MzI4OTY1MjA3Mg==&mid=2247486575&idx=1&sn=3145b7a5e9dda45595e1b51aa7e45171&chksm=ec2aa068db5d297efec6ba982d6a73d2170ef09a01130b7f44819b01de46b30f13644347dbf2#rd)
+<img src="./assets/具身智能产学研公众号.jpg" width="180">
 
-<img src="https://github.com/HuangCongQing/HuangCongQing/assets/20675770/304e0c4d-89d2-4cee-a2a9-3c690611c9d9" width="500px">
+Plus: 本人创建知识星球 **【VLA/WAM/RL · 具身实验室】**，专注具身智能的研究和落地，包括 VLA（视觉-语言-动作）、WAM（世界-动作模型）和 RL（强化学习，真机和仿真）。同时涉及论文方法拆解（公式和工程细节）、预训练与后训练、Sim2Real、灵巧手与关节等硬件、进厂进店的部署案例，简历、面试题和内推，以及比公开稿更早的融资线索。工程师、研究员、创业者、投资人都在，可以直接提问，也提供一对一咨询和资源对接，欢迎扫码加入。
 
+<img src="./assets/知识星球海报.png" width="420">
 
-<!--
-![知识星球自动驾驶感知(PCL/ROS+DL)](https://github.com/HuangCongQing/HuangCongQing/assets/20675770/304e0c4d-89d2-4cee-a2a9-3c690611c9d9)
+学习路线、交流群入口和具身综述论文表，收在 [Embodied-AI](https://github.com/HuangCongQing/Embodied-AI)。
 
-**HuangCongQing/HuangCongQing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+具身交流群按方向进：模型、训练、本体与数据、社区。群满自动换群，二维码长期有效。
 
-Here are some ideas to get you started:
+<img src="./assets/具身交流群.png" width="720">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### 自动驾驶交流群
 
+自动驾驶相关的群继续开放：行业、ROS、PCL、目标检测与语义分割。群满自动换群，二维码长期有效。
 
-<a href="https://discord.gg/XTW52Kt">
-  <img align="left" alt="Abhishek's Discord" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/discord.svg" />
-</a>
-<a href="https://twitter.com/abhisheknaiidu">
-  <img align="left" alt="Abhishek Naidu | Twitter" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/twitter.svg" />
-</a>
-<a href="https://www.linkedin.com/in/abhisheknaiidu/">
-  <img align="left" alt="Abhishek's LinkedIN" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg" />
-</a>
-<a href="https://open.spotify.com/user/e90fe4zsndbm6xoe2t7t8kogf?si=WaLKpwvWTle0btle2qPb6g">
-  <img align="left" alt="Abhishek's Spotify" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/spotify.svg" />
-</a>
--->
+汇总原文：[自动驾驶感知(PCL/ROS+DL)：技术交流群汇总(新版)](https://mp.weixin.qq.com/s?__biz=MzI4OTY1MjA3Mg==&mid=2247486575&idx=1&sn=3145b7a5e9dda45595e1b51aa7e45171&chksm=ec2aa068db5d297efec6ba982d6a73d2170ef09a01130b7f44819b01de46b30f13644347dbf2#rd)
 
-![](https://visitor-badge.glitch.me/badge?page_id=HuangCongQing.HuangCongQing)   <!--修改HuangCongQing-->
-<!-- 20210512开始统计visit-->
+<img src="./assets/自动驾驶交流群.png" width="420">
 
+![](https://visitor-badge.glitch.me/badge?page_id=HuangCongQing.HuangCongQing)
 
-
-[![Chongqing's github stats](https://github-readme-stats.vercel.app/api?username=HuangCongQing "![HuangCongQing's github stats")](https://github.com/HuangCongQing/) 
-
-
-<!--修改HuangCongQing
-
-
-![image](https://user-images.githubusercontent.com/20675770/169835565-08fc9a49-573e-478a-84fc-d9b7c5fa27ff.png)
-
-**往期推荐：**
-1. [本文不提供职业建议，却能助你一生](https://mp.weixin.qq.com/s/rBR62qoAEeT56gGYTA0law)
-2. [聊聊我们大学生面试](https://mp.weixin.qq.com/s?__biz=MzI4OTY1MjA3Mg==&mid=2247484016&idx=1&sn=08bc46266e00572e46f3e5d9ffb7c612&chksm=ec2aae77db5d276150cde1cb1dc6a53e03eba024adfbd1b22a048a7320c2b6872fb9dfef32aa&scene=178&cur_album_id=2253272068899471368#rd)
-3. [清华大学刘知远：好的研究方法从哪来](https://mp.weixin.qq.com/s?__biz=MzI4OTY1MjA3Mg==&mid=2247486340&idx=1&sn=6c5f69bb37d91a343b1a1e7f6929ddae&chksm=ec2aa783db5d2e95ba4c472471267721cafafbe10c298a6d5fae9fed295f455a72f783872249&scene=178&cur_album_id=1855544495514140673#rd)
-
--->
+[![HuangCongQing's github stats](https://github-readme-stats.vercel.app/api?username=HuangCongQing)](https://github.com/HuangCongQing/)
